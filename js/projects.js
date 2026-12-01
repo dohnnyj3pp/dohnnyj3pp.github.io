@@ -152,6 +152,15 @@ function bootProject() {
     const card = cards[PLATFORM.project];
     const project = card?.dataset.project;
 
+    if (project === "asp-retail") {
+        window.open(
+            "https://asp-software.ca",
+            "_blank",
+            "noopener,noreferrer"
+        );
+        return;
+    }
+
     if (project === "poker-hand-trainer") {
         window.open(
             "https://dohnnyj3pp.github.io/poker-hand-trainer",
